@@ -1,0 +1,7 @@
+.codex-usage-indicator {
+    spacing: 4px;
+}
+
+.codex-usage-indicator StLabel {
+    font-weight: bold;
+}

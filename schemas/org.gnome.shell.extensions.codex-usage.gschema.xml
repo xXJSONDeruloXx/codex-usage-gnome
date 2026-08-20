@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <enum id="org.gnome.shell.extensions.codex-usage.enum.panel-position">
+    <value nick="left" value="0"/>
+    <value nick="center" value="1"/>
+    <value nick="right" value="2"/>
+  </enum>
+
+  <enum id="org.gnome.shell.extensions.codex-usage.enum.icon">
+    <value nick="gpt" value="0"/>
+    <value nick="activity" value="1"/>
+    <value nick="terminal" value="2"/>
+    <value nick="science" value="3"/>
+    <value nick="star" value="4"/>
+  </enum>
+
+  <schema id="org.gnome.shell.extensions.codex-usage"
+          path="/org/gnome/shell/extensions/codex-usage/">
+    <key name="refresh-interval" type="i">
+      <default>5</default>
+      <summary>Refresh interval</summary>
+      <description>Minutes between Codex usage checks</description>
+      <range min="1" max="60"/>
+    </key>
+
+    <key name="show-icon" type="b">
+      <default>true</default>
+      <summary>Show icon</summary>
+      <description>Show the selected icon in the top bar</description>
+    </key>
+
+    <key name="panel-position" enum="org.gnome.shell.extensions.codex-usage.enum.panel-position">
+      <default>'right'</default>
+      <summary>Panel position</summary>
+      <description>GNOME top-bar section used by the indicator</description>
+    </key>
+
+    <key name="icon" enum="org.gnome.shell.extensions.codex-usage.enum.icon">
+      <default>'gpt'</default>
+      <summary>Indicator icon</summary>
+      <description>Icon shown beside the remaining percentage</description>
+    </key>
+  </schema>
+</schemalist>

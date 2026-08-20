@@ -1,0 +1,8 @@
+{
+  "uuid": "codex-usage@local",
+  "name": "Codex Usage",
+  "description": "Shows the remaining Codex usage percentage in the GNOME top bar.",
+  "version": 2,
+  "settings-schema": "org.gnome.shell.extensions.codex-usage",
+  "shell-version": ["50"]
+}
